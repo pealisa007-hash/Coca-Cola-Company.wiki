@@ -1,6 +1,8 @@
 # The Coca-Cola Company
 
-## O podjetju
+
+### **O podjetju**
+
 The Coca-Cola Company je ameriško podjetje in je eno izmed največjih proizvajalcev pijač na svetu, njegove izdelke pa pijejo v več kot 200 državah.
 
 ## Vizija
