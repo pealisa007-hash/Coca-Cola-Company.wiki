@@ -20,7 +20,7 @@ Podjetje ponuja široko paleto pijač:
 - Čaji in kave: FUZE, Costa Coffee, Peace Tea, Gold Peak Tea, Ayataka, Dogadan, Georgia
 - Alkoholne pijače: Fresca Mixed, Fresca Hard, Jack Daniel's & Coca-Cola, Simply Spiked, Topo Chico Hard, Minute Maid Spiked, Lemon-Dou
 
-<table>
+<table style="width: 150;">
   <tr>
     <td><img width="500" alt="image" src="https://github.com/user-attachments/assets/01295e7a-2118-40f7-a3b1-875fbf265ae8" /></td>
     <td><img width="350" alt="image" src="https://github.com/user-attachments/assets/32cb448f-895c-4bf5-a128-20d3a6d5292d" /></td>
@@ -34,7 +34,7 @@ Podjetje ponuja široko paleto pijač:
 
 - **1915 - Prva steklenica Coca‑Cole** Steklenica s prepoznavno obliko je našla svoje mesto v umetnosti, glasbi in oglaševanju. Je ena najbolj znanih oblik na svetu.
 
-<img width="1000" height="745" alt="image" align="right" src="https://github.com/user-attachments/assets/bc8eb914-bf96-40d9-9942-bd817bbe520a" />
+<img width="100" alt="image" align="right" src="https://github.com/user-attachments/assets/bc8eb914-bf96-40d9-9942-bd817bbe520a" />
 
 
 - **1917** Prizadevanja so na področju trajnostnega razvoja zajemala širok nabor tem, med katerimi so: voda, opolnomočenje žensk, blaginja skupnosti, embalaža, emisije, človekove pravice in pravice na delovnem mestu ter kmetijstvo.
