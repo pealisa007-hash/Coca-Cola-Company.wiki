@@ -1,6 +1,6 @@
 # The Coca-Cola Company
 
-<img width="480" height="251" alt="image" src="https://github.com/user-attachments/assets/7576487d-410e-486e-9bca-c1e3cdfc09e0" />
+<img width="480" align="right" height="251" alt="image" src="https://github.com/user-attachments/assets/7576487d-410e-486e-9bca-c1e3cdfc09e0" />
 
 ### **O podjetju**
 
