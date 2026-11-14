@@ -23,8 +23,8 @@ Podjetje ponuja široko paleto pijač:
 <table>
   <tr>
     <td><img width="500" alt="image" src="https://github.com/user-attachments/assets/01295e7a-2118-40f7-a3b1-875fbf265ae8" /></td>
-    <td><img width="500" alt="image" src="https://github.com/user-attachments/assets/32cb448f-895c-4bf5-a128-20d3a6d5292d" /></td>
-    <td><img width="500" alt="image" src="https://github.com/user-attachments/assets/7ad5a9d6-9cc9-47f6-9576-0e6f9c4cde0d"/></td>
+    <td><img width="390" alt="image" src="https://github.com/user-attachments/assets/32cb448f-895c-4bf5-a128-20d3a6d5292d" /></td>
+    <td><img width="250" alt="image" src="https://github.com/user-attachments/assets/7ad5a9d6-9cc9-47f6-9576-0e6f9c4cde0d"/></td>
   </tr>
 </table>
 
