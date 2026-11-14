@@ -1,15 +1,18 @@
 # The Coca-Cola Company
 
+
 <img width="480" align="right" height="251" alt="image" src="https://github.com/user-attachments/assets/7576487d-410e-486e-9bca-c1e3cdfc09e0" />
 
 ### **O podjetju**
 
 The Coca-Cola Company je ameriško podjetje in je eno izmed največjih proizvajalcev pijač na svetu, njegove izdelke pa pijejo v več kot 200 državah.
 
-## Vizija
+### **Vizija**
+
 Vizija podjetja je ustvarjati blagovne znamke in pijače, ki jih ljudje obožujejo ter ki osvežujejo njihovo telo in duha, hkrati pa gradijo trajnostno poslovanje in boljšo skupno prihodnost za ljudi, skupnosti in planet.
 
-## Kaj prodajajo
+### **Kaj prodajajo**
+
 Podjetje ponuja široko paleto pijač:
 - Gazirane pijače: Coca-Cola, Diet Coke, Fanta, Sprite, Appletiser, Barqs, Fresca, Schweppes, Thums Up
 - Hidracijske pijače: Dasani, BODYARMOR, Smartwater, Powerade, Topo Chico, Aquarius, Ciel, I Lohas, Vitaminwater
@@ -18,7 +21,8 @@ Podjetje ponuja široko paleto pijač:
 - Alkoholne pijače: Fresca Mixed, Fresca Hard, Jack Daniel's & Coca-Cola, Simply Spiked, Topo Chico Hard, Minute Maid Spiked, Lemon-Dou
 
 
-## Zgodovina
+### **Zgodovina**
+
 - **1886 - Nastanek Coca‑Cole** Dr. John Pemberton je prinesel svoj izpopolnjeni sirup v lekarno Jacobs v središču Atlante, kjer so natočili prvi kozarec Coca‑Cole. V prvem letu so postregli približno devet pijač na dan.
 
 - **1915 - Prva steklenica Coca‑Cole** Steklenica s prepoznavno obliko je našla svoje mesto v umetnosti, glasbi in oglaševanju. Je ena najbolj znanih oblik na svetu.
@@ -29,5 +33,5 @@ Podjetje ponuja široko paleto pijač:
 
 - **Danes:** Ena najbolj prepoznavnih blagovnih znamk na svetu.
 
-## Zanimivost
+### **Zanimivost**
 Natančen recept za Coca-Colo je še vedno poslovna skrivnost.
