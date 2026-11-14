@@ -20,9 +20,14 @@ Podjetje ponuja široko paleto pijač:
 - Čaji in kave: FUZE, Costa Coffee, Peace Tea, Gold Peak Tea, Ayataka, Dogadan, Georgia
 - Alkoholne pijače: Fresca Mixed, Fresca Hard, Jack Daniel's & Coca-Cola, Simply Spiked, Topo Chico Hard, Minute Maid Spiked, Lemon-Dou
 
-<img width="300" alt="image" src="https://github.com/user-attachments/assets/01295e7a-2118-40f7-a3b1-875fbf265ae8" /> 
-<img width="840" align="right" alt="image" src="https://github.com/user-attachments/assets/d15db113-d737-47fe-9e8b-a9a24b429833" /> 
-<img width="320" align="right" alt="image" src="https://github.com/user-attachments/assets/0febe1c9-5457-426a-bd6f-eee72cb35453" />
+<table>
+  <tr>
+    <td><img width="300" alt="image" src="https://github.com/user-attachments/assets/01295e7a-2118-40f7-a3b1-875fbf265ae8" /></td>
+    <td><img width="840" alt="image" src="https://github.com/user-attachments/assets/d15db113-d737-47fe-9e8b-a9a24b429833" /> </td>
+    <td><img width="320" alt="image" src="https://github.com/user-attachments/assets/0febe1c9-5457-426a-bd6f-eee72cb35453" />
+</td>
+  </tr>
+</table>
 
 
 ### **Zgodovina**
