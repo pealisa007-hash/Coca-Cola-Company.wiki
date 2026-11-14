@@ -1,5 +1,6 @@
 # The Coca-Cola Company
 
+<img width="480" height="251" alt="image" src="https://github.com/user-attachments/assets/7576487d-410e-486e-9bca-c1e3cdfc09e0" />
 
 ### **O podjetju**
 
@@ -27,8 +28,6 @@ Podjetje ponuja široko paleto pijač:
 - **1971 - Nastanek oglasa »Hilltop«** Coca-Cola ni bila prikazana zgolj kot to, za kar je bila prvotno zasnovana – kot osvežilna pijača, temveč kot drobna skupna točka med vsemi ljudmi, kot univerzalno priljubljena formula, ki jim za nekaj trenutkov dela družbo.
 
 - **Danes:** Ena najbolj prepoznavnih blagovnih znamk na svetu.
-
-<img width="960" height="302" alt="image" src="https://github.com/user-attachments/assets/7576487d-410e-486e-9bca-c1e3cdfc09e0" />
 
 ## Zanimivost
 Natančen recept za Coca-Colo je še vedno poslovna skrivnost.
