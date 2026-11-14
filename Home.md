@@ -23,8 +23,8 @@ Podjetje ponuja široko paleto pijač:
 <table>
   <tr>
     <td><img width="500" alt="image" src="https://github.com/user-attachments/assets/01295e7a-2118-40f7-a3b1-875fbf265ae8" /></td>
-    <td><img width="390" alt="image" src="https://github.com/user-attachments/assets/32cb448f-895c-4bf5-a128-20d3a6d5292d" /></td>
-    <td><img width="250" alt="image" src="https://github.com/user-attachments/assets/7ad5a9d6-9cc9-47f6-9576-0e6f9c4cde0d"/></td>
+    <td><img width="350" alt="image" src="https://github.com/user-attachments/assets/32cb448f-895c-4bf5-a128-20d3a6d5292d" /></td>
+    <td><img width="270" alt="image" src="https://github.com/user-attachments/assets/7ad5a9d6-9cc9-47f6-9576-0e6f9c4cde0d"/></td>
   </tr>
 </table>
 
@@ -33,6 +33,9 @@ Podjetje ponuja široko paleto pijač:
 - **1886 - Nastanek Coca‑Cole** Dr. John Pemberton je prinesel svoj izpopolnjeni sirup v lekarno Jacobs v središču Atlante, kjer so natočili prvi kozarec Coca‑Cole. V prvem letu so postregli približno devet pijač na dan.
 
 - **1915 - Prva steklenica Coca‑Cole** Steklenica s prepoznavno obliko je našla svoje mesto v umetnosti, glasbi in oglaševanju. Je ena najbolj znanih oblik na svetu.
+
+<img width="1000" height="745" alt="image" align="right" src="https://github.com/user-attachments/assets/bc8eb914-bf96-40d9-9942-bd817bbe520a" />
+
 
 - **1917** Prizadevanja so na področju trajnostnega razvoja zajemala širok nabor tem, med katerimi so: voda, opolnomočenje žensk, blaginja skupnosti, embalaža, emisije, človekove pravice in pravice na delovnem mestu ter kmetijstvo.
 
